@@ -1,0 +1,12 @@
+{
+  "name": "聯絡人清單",
+  "short_name": "聯絡人",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#f3f5f2",
+  "theme_color": "#f3f5f2",
+  "icons": [
+    {"src": "icon-5122.png?v=1.0.1", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-1802.png?v=1.0.1", "sizes": "180x180", "type": "image/png", "purpose": "any"}
+  ]
+}
